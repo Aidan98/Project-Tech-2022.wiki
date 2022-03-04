@@ -1,6 +1,7 @@
 # Templating
-
-#Linters
+I am using EJS as my templating engine
+![EJS logo](https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Fmiro.medium.com%2Fmax%2F1400%2F1%2A-8c5bXmKhpKg8NRnBMu0zQ.gif&sp=1646386440Tbe23abc2a2e95e4a757c2a080ebadb8eaf0f7481f8059637480c852676d87b2e)
+# Linters
 Since we'll be using CSS, JS and HTML during this project I decided to install a linter for each of them I made sure that the linters had a good rating (3,5 star or higher) before installing them. The linters I have chosen are: "Beautify css/sass/scss/less", "IntelliSense for CSS class names in HTML" (which helps with class name completion for HTML attributes) and last but not least "jshint"
 
 ![Linter for css](https://github.com/Aidan98/Project-Tech/blob/master/Assets/images/csslint.png)
