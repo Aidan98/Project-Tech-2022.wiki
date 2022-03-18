@@ -1,1 +1,2 @@
 # Concept
+Festify is an app that allows it's users encounter new people based on their shared interest in music (genres), and go to festivals / concerts together. Festify is not strictly a "Dating" app, but it can be used as such as you are able to communicate via chat and set dates to meet each other. Since this app centered on music I want to have the aesthetic and design of a music streaming platform like Spotify or Apple music.
