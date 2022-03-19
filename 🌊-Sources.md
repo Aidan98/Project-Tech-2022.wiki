@@ -3,6 +3,7 @@
 * How to apply font-face https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display
 * Change checkboxes into "buttons" https://codepen.io/FlorinCornea/pen/poNBrzm
 * Complete guide on how to use grid https://css-tricks.com/snippets/css/complete-guide-grid/
+* Error message styling https://codepen.io/A-K-O/pen/LYeNWqE?editors=1100
 
 
 # Backend
