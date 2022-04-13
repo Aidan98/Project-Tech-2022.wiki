@@ -22,3 +22,40 @@ In this example normal functions are still being used, but I will be using arrow
 * Using `let` and `const` instead of `var`.
 
 ## Eslint configuration
+Here is how I configured my linter, so that it would help me enforce the rules I have set for myself.
+```javascript
+module.exports = {
+    'env': {
+        'browser': true,
+        'commonjs': true,
+        'es2021': true
+    },
+    'extends': 'eslint:recommended',
+    'parserOptions': {
+        'ecmaVersion': 'latest'
+    },
+    'rules': {
+        'indent': [
+            'error',
+            4
+        ],
+        'quotes': [
+            'error',
+            'single',
+            {
+                'allowTemplateLiterals': true
+            }
+        ],
+        'semi': [
+            'error',
+            'never'
+        ],
+        'no-undef': [2, {
+            typeof: true,
+        }]
+    },
+    'globals': {
+        'NodeJS': true
+    },
+};
+```
