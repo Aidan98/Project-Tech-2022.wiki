@@ -13,7 +13,7 @@ I have chosen "One Monokai" as my theme, I usually code at night so I was lookin
 ![My chosen theme](https://github.com/Aidan98/Project-Tech/blob/master/Assets/images/theme.png)
 
 
-# Linters
+# Extensions
 Since we'll be using CSS, JS and HTML during this project I decided to install a linter for each of them I made sure that the linters had a good rating (3,5 star or higher) before installing them. The linters I have chosen are: "Beautify css/sass/scss/less", "IntelliSense for CSS class names in HTML" (which helps with class name completion for HTML attributes) and last but not least "jshint" as well as the aforementioned  "EJS language support" extension.
 
 ![Linter for css](https://github.com/Aidan98/Project-Tech/blob/master/Assets/images/csslint.png)
