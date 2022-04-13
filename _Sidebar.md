@@ -17,4 +17,4 @@
 * [:calendar: Week 3](https://github.com/noyamirai/cmd-online/wiki/week-3)
 
 ## Sources
-* [:books: Resources](https://github.com/noyamirai/cmd-online/wiki/resources)
+* [:books: Resources](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%8C%8A-Sources)
