@@ -1,20 +1,21 @@
-## Concept
-* [:memo: Ideas & Concept](https://github.com/noyamirai/cmd-online/wiki/concept)
-* [🗣 Job Stories](https://github.com/noyamirai/cmd-online/wiki/story)
-* [:dart: Requirements](https://github.com/noyamirai/cmd-online/wiki/requirements)
-* [🎨 Design & Styling](https://github.com/noyamirai/cmd-online/wiki/design)
+## 🖼️ Concept
+* [Ideas & Concept](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%92%A1-Ideas-&-Concept)
+* [Job Stories](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%92%BC-Job-stories)
+* [Requirements](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%93%84-Requirements-list)
+* [Design & Styling](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%8E%A8-Design-&-Styling)
 
-## Configuration
-* [:cop: Git strategy](https://github.com/noyamirai/cmd-online/wiki/git)
-* [:clipboard: Coding standards](https://github.com/noyamirai/cmd-online/wiki/standards)
+## ⚙️ Configuration
+* [Git strategy](https://github.com/noyamirai/cmd-online/wiki/git)
+* [Coding standards](https://github.com/noyamirai/cmd-online/wiki/standards)
 
-## Client-side
-* [:rainbow: Progressive enhancement](https://github.com/noyamirai/cmd-online/wiki/component)
+## 🖥️ Client-side
+* [Progressive enhancement](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%A6%BE-Progressive-enhancement)
+* [API]()
 
-## Process
-* [:calendar: Week 1](https://github.com/noyamirai/cmd-online/wiki/week-1)
-* [:calendar: Week 2](https://github.com/noyamirai/cmd-online/wiki/week-2)
-* [:calendar: Week 3](https://github.com/noyamirai/cmd-online/wiki/week-3)
+## 🗓️ Process
+* [Week 1](https://github.com/noyamirai/cmd-online/wiki/week-1)
+* [Week 2](https://github.com/noyamirai/cmd-online/wiki/week-2)
+* [Week 3](https://github.com/noyamirai/cmd-online/wiki/week-3)
 
-## Sources
-* [:books: Resources](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%8C%8A-Sources)
+## 🌊 Sources
+* [Resources](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%8C%8A-Sources)
