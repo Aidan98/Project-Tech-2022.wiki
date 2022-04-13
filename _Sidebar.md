@@ -8,6 +8,7 @@
 * [Git strategy](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%8C%BF-Git)
 * [Coding standards](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%93%83-Coding-standards)
 * [Code editor](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%96%A5%EF%B8%8F-Configuration)
+* [Templating engine](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%92%BB-Templating-engine)
 
 ## 🖥️ Client-side
 * [Progressive enhancement](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%A6%BE-Progressive-enhancement)
