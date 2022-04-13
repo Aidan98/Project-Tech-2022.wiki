@@ -5,7 +5,7 @@ For the templating engine our lecturers recommended to either use handlebars or 
 
 ![EJS logo](https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Fejs.bootcss.com%2Fassets%2Fimages%2Fejs-logo.png&sp=1647605312T5792d68f48d78ed1785c599457eb4f0f1ac8bdb877dcedebab95ebe054104f31)
 
-#Handlebars
+# Handlebars
 
 
 ## EJS vs Handlebars
