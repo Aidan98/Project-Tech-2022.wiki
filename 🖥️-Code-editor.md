@@ -18,7 +18,7 @@ Since we'll be using CSS, JS and HTML during this project I decided to install a
 
 it also helped to install the "EJS language support" extension which helps autocomplete EJS tags
 
-
+![EJS extension](https://github.com/Aidan98/Project-Tech-2022/blob/main/public/images/EJS_extension.png?raw=true)
 ![Linter for css](https://github.com/Aidan98/Project-Tech/blob/master/Assets/images/csslint.png)
 ![Extension for HTML](https://github.com/Aidan98/Project-Tech/blob/master/Assets/images/linthtml.png)
 ![Linter for js](https://github.com/Aidan98/Project-Tech/blob/master/Assets/images/jslint.png)
