@@ -17,3 +17,4 @@
 * How to populate using mongoose https://mongoosejs.com/docs/populate.html
 * How to find and update data in MongoDB using Mongoose https://mongoosejs.com/docs/tutorials/findoneandupdate.html
 * How to hande authentication and create protected routes https://morioh.com/p/88d350eef785
+* Handlebars guide https://handlebarsjs.com/guide/#evaluation-context
