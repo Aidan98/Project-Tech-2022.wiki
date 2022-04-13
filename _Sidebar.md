@@ -15,7 +15,7 @@
 ## 🗓️ Process
 * [Week 1](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%93%86-Week-1)
 * [Week 2](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%93%86-Week-2)
-* [Week 3](https://github.com/noyamirai/cmd-online/wiki/week-3)
+* [Week 3](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%93%86-Week-3)
 * [Resit](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%94%81-Resit)
 
 ## 🌊 Sources
