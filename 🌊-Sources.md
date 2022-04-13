@@ -1,5 +1,5 @@
 # Frontend
-* Guide on fontshttps://css-tricks.com/snippets/css/system-font-stack/
+* Guide on fonts https://css-tricks.com/snippets/css/system-font-stack/
 * How to apply font-face https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display
 * Change checkboxes into "buttons" https://codepen.io/FlorinCornea/pen/poNBrzm
 * Complete guide on how to use grid https://css-tricks.com/snippets/css/complete-guide-grid/
