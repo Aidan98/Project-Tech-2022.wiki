@@ -5,7 +5,7 @@
 * [Design & Styling](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%8E%A8-Design-&-Styling)
 
 ## ⚙️ Configuration
-* [Git strategy](https://github.com/noyamirai/cmd-online/wiki/git)
+* [Git strategy](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%8C%BF-Git)
 * [Coding standards](https://github.com/noyamirai/cmd-online/wiki/standards)
 
 ## 🖥️ Client-side
