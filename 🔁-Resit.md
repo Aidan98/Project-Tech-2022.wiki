@@ -9,4 +9,5 @@ Here are the changes I made for the resit
 * Split 'coding standards', 'Templating engine' and 'code editor' into separate pages and organized them under 'Configuration'.
 * Added a comparison between various templating engines and why I chose EJS.
 * Added Git strategy.
-* Organized my requirements list into a table. 
+* Organized my requirements list into a table.
+* Renamed the page 'Configuration' to 'Code editor' as that is the only thing that page now contains.
