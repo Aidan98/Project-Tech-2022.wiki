@@ -39,4 +39,4 @@ I also had to create an `if` Statement that checks if the user uploaded an image
 
 ```
 
-I replaced `seed` With `name` So whenever a user registers it will generate a unique icon for that specific user, provided they don’t upload a profile picture of their own.
+I replaced `seed` Within the URL with `name` So whenever a user registers it will generate a unique icon for that specific user, provided they don’t upload a profile picture of their own.
