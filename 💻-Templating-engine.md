@@ -6,7 +6,7 @@ For the templating engine our lecturers recommended to either use handlebars or 
 # EJS
 
 
-![EJS extension](https://github.com/Aidan98/Project-Tech-2022/blob/main/public/images/EJS_extension.png?raw=true)
+
 
 # Handlebars
 
