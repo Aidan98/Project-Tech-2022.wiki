@@ -1,6 +1,6 @@
 # Code editor
 Before I started this project I used Sublime text, I found it to be very easy to use and configure it to my liking  when compared to Brackets. During earlier projects like "Internetstandaarden" and "Inleiding programmeren" I noticed that a lot of students would encounter issues specifically related to Brackets, which I did not encounter on Sublime; making the choice even easier for me. I switched to Visual Studio code (VScode) because it has a bigger community when compared to Sublime which makes finding help and extensions easier, configuring VScode is also easier. Furthermore VScode is more of a Integrated Development Environment (IDE) whereas Sublime text is purely a text editor, so if I want to further delve into programming it's more logical to start getting used to using VScode.
-![VScode logo](https://dashboard.snapcraft.io/site_media/appmedia/2019/05/code_ozwVHSV.png)
+* ![VScode logo](https://dashboard.snapcraft.io/site_media/appmedia/2019/05/code_ozwVHSV.png)
 
 
 
