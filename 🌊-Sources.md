@@ -4,6 +4,7 @@
 * Change checkboxes into "buttons" https://codepen.io/FlorinCornea/pen/poNBrzm
 * Complete guide on how to use grid https://css-tricks.com/snippets/css/complete-guide-grid/
 * Error message styling https://codepen.io/A-K-O/pen/LYeNWqE?editors=1100
+* API https://avatars.dicebear.com/styles/identicon
 
 
 # Backend
