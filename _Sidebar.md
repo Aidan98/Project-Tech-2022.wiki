@@ -10,7 +10,7 @@
 
 ## 🖥️ Client-side
 * [Progressive enhancement](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%A6%BE-Progressive-enhancement)
-* [API]()
+* [API](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%92%BD-API)
 
 ## 🗓️ Process
 * [Week 1](https://github.com/Aidan98/Project-Tech-2022/wiki/%F0%9F%93%86-Week-1)
