@@ -11,3 +11,4 @@ Here are the changes I made for the resit
 * Added Git strategy.
 * Organized my requirements list into a table.
 * Renamed the page 'Configuration' to 'Code editor' as that is the only thing that page now contains.
+* Renamed the header 'Linters' to 'Extensions' as the former title is inaccurate to what is being described underneath it.
